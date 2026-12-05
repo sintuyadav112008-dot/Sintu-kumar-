@@ -1,0 +1,6 @@
+{
+  "name": "Smart Ghar Kharcha",
+  "description": "Family Household & Ration Expense Management System with real-time family collaboration, budgets, reports, and Hindi/English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
